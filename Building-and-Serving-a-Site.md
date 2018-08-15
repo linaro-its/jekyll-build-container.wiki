@@ -1,5 +1,7 @@
 This variant on building a site ends with Jekyll running its web server so that you can test and validate the site.
 
+Make sure you've read [Getting Started](Getting-Started)
+
 Run the script:
 
     ./build-and-serve-site.sh
