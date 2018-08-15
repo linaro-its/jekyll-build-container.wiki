@@ -9,4 +9,5 @@ This wiki contains documentation on how to use those scripts. Unless otherwise s
 * [Getting Started](Getting-Started)
 * [Building a Site](Building-a-Site)
 * [Building and Serving a Site](Building-and-Serving-a-Site)
-
+* [Pull Requests and Issues](Pull-Requests-and-Issues)
+* [Windows 10 Notes](Windows-10-Notes)
