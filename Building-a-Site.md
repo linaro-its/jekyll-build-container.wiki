@@ -1,3 +1,5 @@
+Make sure you've read [Getting Started](Getting-Started) first.
+
 Run the script:
 
     ./build-site.sh
