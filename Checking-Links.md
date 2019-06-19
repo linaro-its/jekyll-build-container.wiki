@@ -1,10 +1,8 @@
+# WORK IN PROGRESS
+
 Run the script:
 
     ./check-links.sh
-
-or, on Windows 10:
-
-    .\check-links.ps1
 
 This will run Linaro's link checker script against the built site. The link checker is also run against Pull Requests to make sure that contributions do not contain any broken links, so it is advisable to run this script before creating a PR.
 
