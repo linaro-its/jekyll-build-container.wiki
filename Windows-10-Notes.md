@@ -22,7 +22,16 @@ and change the `docker run` command to this:
 
 ### Notes
 
-This approach will default to putting the desired gems inside the source repository directory. You will also see messages like this being displayed:
+This approach will default to putting the desired gems inside the source repository directory. You can specify an alternative location if desired but, wherever the gems are placed, the directory must exist first otherwise you will get this error:
+
+```
+Error response from daemon: Mount denied:
+The source path "<path>/.gems"
+doesn't exist and is not known to Docker.
+See 'C:\Program Files\Docker\Docker\Resources\bin\docker.exe run --help'.
+```
+
+You will also see messages like this being displayed:
 
 ```
 `/srv/home` is not a directory.
