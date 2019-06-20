@@ -10,6 +10,8 @@ Set-Item -path env:JEKYLL_CONFIG -value ("_config.yml,_config-"+$env:JEKYLL_ENV+
 docker run --rm -it -p 4000:4000 -v ${pwd}/.gems:/gems -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest build-site.sh
 ```
 
+If you want to test your own variant of the build container, replace `latest` with your own container's tag.
+
 If you want to build and serve the site, define this environment variable:
 
     Set-Item -path env:JEKYLL_ACTION -value "serve"
