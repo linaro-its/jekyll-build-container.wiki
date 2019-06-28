@@ -1,5 +1,6 @@
 * [System Requirements](System-Requirements)
 * [Getting Started](Getting-Started)
+* [Ruby Gems](Ruby-Gems)
 * [Building a Site](Building-a-Site)
 * [Building and Serving a Site](Building-and-Serving-a-Site)
 * [Checking Links](Checking-Links)
