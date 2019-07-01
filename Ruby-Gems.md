@@ -13,4 +13,7 @@ If you are contributing to a web site and you need a new gem or a higher version
 3. If you need a higher version, **duplicate** the existing line that installs the gem and change the version number appropriately. Other sites may still need the older version. **Only** replace the line completely if the higher version fixes a security issue.
 4. Build the container using the instructions in the README, remembering to use your own tag for testing.
 5. Test against the site you are contributing to.
-6. When you are happy that everything is correct, create a Pull Request.
+6. When you are happy that everything is correct, create a Pull Request for **this** repository. After it has been approved, Linaro's build server will build a new version of the container. You can then proceed with raising a Pull Request for the web site repository that you are contributing to.
+
+Please note that if you make changes to a web site repository that includes gem changes and you do not follow the above steps, your web site Pull Request may fail when the test build is carried out.
+
