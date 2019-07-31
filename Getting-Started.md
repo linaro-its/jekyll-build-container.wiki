@@ -4,12 +4,14 @@ All of the scripts expect to be run with the repository directory as the current
     cd Connect
     ./build-site.sh
 
+As a precursor to actually building the site, the process runs `jekyll doctor` to ensure that there are no "hidden" problems with the source material, such as multiple source pages generating the same destination page.
+
 By default:
 
 * the build script will use the linaroits/jekyllsitebuild container tagged as "latest". If you want to make changes to the container and test them against a site build, set `JEKYLLSITEBUILD` to the desired tag.
 
-* all gems used by the site build process will be saved in a directory called `.gems` in the current directory. At the current time, this can not be overridden. This is done to isolate the gems required by each web site.
-
-* the build script will put the output from the Jekyll build process in a directory called `built_site` inside the current (repo) directory. If you want the Jekyll output to go elsewhere, set `OUTPUT_DIR` before running the script.
-
 * the site will be built as a staging site. If you want to build the production version, `JEKYLL_ENV` must be set to `production` (case-sensitive) before running any script.
+
+* the build script will put the output from the Jekyll build process in a directory named by the `destination` attribute in the Jekyll configuration. This will typically be `staging.<site>` or `production.<site>`, and that is controlled by the previous note.
+
+As noted in [Ruby Gems](Ruby-Gems), the build container includes all of the gems being used by each site maintained by Linaro. If you modify the `Gemfile` file in a site repository, you **must** make a corresponding change to the `Dockerfile` in this repository otherwise the change you are making may cause the site not to build.
