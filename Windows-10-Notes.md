@@ -5,7 +5,7 @@ There are, potentially, two ways to use the container: run it directly under Win
 Running the container under Windows is, actually, the more straightforward option but you need to explicitly set the staging/production environment as desired, e.g.:
 
 ```
-docker run --rm -it -p 4000:4000 -e JEKYLL_ENV="staging" -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest
+docker run --rm -it -e JEKYLL_ENV="staging" -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest
 ```
 
 If you want to test your own variant of the build container, replace `latest` with your own container's tag.
