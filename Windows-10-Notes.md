@@ -5,24 +5,11 @@ There are, potentially, two ways to use the container: run it directly under Win
 Running the container under Windows is, actually, the more straightforward option but you need to set up some environment variables in PowerShell first, e.g.:
 
 ```
-Set-Item -path env:JEKYLL_ENV -value "staging"
-docker run --rm -it -p 4000:4000 -e JEKYLL_ENV -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest build-site.sh
+docker run --rm -it -p 4000:4000 -e JEKYLL_ENV="staging" -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest build-site.sh
 ```
 
 If you want to test your own variant of the build container, replace `latest` with your own container's tag.
 
-If you want to build and serve the site, define this environment variable:
+If you want to build and serve the site, change the `docker run` command to this:
 
-    Set-Item -path env:JEKYLL_ACTION -value "serve"
-
-and change the `docker run` command to this:
-
-    docker run --rm -it -p 4000:4000 -e JEKYLL_ENV -e JEKYLL_ACTION -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest build-site.sh
-
-### Notes
-
-You will see this message being displayed:
-
-    Don't run Bundler as root. Bundler can ask for sudo if it is needed, and installing your bundle as root will break this application for all non-root users on this machine.
-
-This is to be expected because of the way `bundle` is getting run from the Windows-execution of the container.
+    docker run --rm -it -p 4000:4000 -e JEKYLL_ENV="staging" -e JEKYLL_ACTION="serve" -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest build-site.sh
