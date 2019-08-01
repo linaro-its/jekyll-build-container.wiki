@@ -2,7 +2,7 @@ This is for guidance/information only. Limited to no support can be provided if 
 
 There are, potentially, two ways to use the container: run it directly under Windows or run it under WSL (Windows Subsystem for Linux).
 
-Running the container under Windows is, actually, the more straightforward option but you need to set up some environment variables in PowerShell first, e.g.:
+Running the container under Windows is, actually, the more straightforward option but you need to explicitly set the staging/production environment as desired, e.g.:
 
 ```
 docker run --rm -it -p 4000:4000 -e JEKYLL_ENV="staging" -v ${pwd}:/srv/source linaroits/jekyllsitebuild:latest build-site.sh
