@@ -19,3 +19,5 @@ It is a straightforward CSV file with three fields:
 As a minimum, it is possible to work on just one of the repositories used in building a site then run the `build-site.sh` script and the build process will automatically take care of the rest, including downloading any missing repositories.
 
 The built copy of the site is placed in the same directory that you are running the `build-site.sh` script from. So, for example, if you are in the 96Boards documentation directory and run the script, a directory called `staging.96boards.org` or `production.96boards.org` will be created there with the site inside it. There will also be a directory called `merged_sources` created which is where the combination of all of the repositories is placed.
+
+Please note that if the build process downloads a missing repository from GitHub, it will use the default branch for that repo. If you need more control over the branches used, you must clone the repository onto your computer and then specify the location of the repo when you run the `build-site` script.
