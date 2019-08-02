@@ -2,6 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Ruby Gems](Ruby-Gems)
 * [Building a Site](Building-a-Site)
+* [Building sites that use multiple git repos](Building-sites-that-use-multiple-git-repositories)
 * [Building and Serving a Site](Building-and-Serving-a-Site)
 * [Checking Links](Checking-Links)
 * [Pull Requests and Issues](Pull-Requests-and-Issues)
