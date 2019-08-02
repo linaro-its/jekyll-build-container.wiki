@@ -8,7 +8,9 @@ NSBREPO2,https://github.com/96boards/documentation.git,/_documentation
 ```
 It is a straightforward CSV file with three fields:
 
-* The name of an environment variable which, if set, points to a directory on your computer where a local copy of this repository can be found.
+* The name of an environment variable which, if set, points to a directory on your computer where a local copy of this repository can be found, e.g.:
+
+    export NSBREPO2=../96b-documentation
 
 * The HTTPS URL that can be used to fetch the repository if you don't have a copy of it locally.
 
