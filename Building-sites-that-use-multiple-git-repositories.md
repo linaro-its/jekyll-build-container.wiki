@@ -42,4 +42,5 @@ The built copy of the site is placed in the same directory that you are running 
 
 Please note that if the build process downloads a missing repository from GitHub, it will use the default branch for that repo. If you need more control over the branches used, you must clone the repository onto your computer and then specify the location of the repo when you run the `build-site` script.
 
-When merging the repos together, the build process takes advantage of anything pre-existing in `merged_sources`. If a built site is not as you would expect, you may want to consider deleting the `merged_sources` directory and trying to build the site again to see if that solves the problem you are seeing.
+When merging the repos together, the build process takes advantage of anything pre-existing in `merged_sources`. If a built site is not as you would expect, you may want to consider deleting the `merged_sources` directory and trying to build the site again to see if that solves the problem you are seeing. **PLEASE NOTE** that if you delete anything from one of the source repos, it will *not* be deleted from `merged_sources` - you will need to delete the `merged_sources` directory under these circumstances.
+
