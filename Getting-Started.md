@@ -1,4 +1,4 @@
-All of the scripts expect to be run with the repository directory as the current directory. So, for example, if you are building the Connect web site, you could do this:
+The script to build the site expects to be run with the repository directory as the current directory. So, for example, if you are building the Connect web site, you could do this:
 
     git clone git@github.com:Linaro/Connect.git
     cd Connect
