@@ -30,13 +30,15 @@ The JSON file consists of two parts:
 
   * `tag`: The name of an environment variable which, if set, points to a directory on your computer where a local copy of this repository can be found, e.g.:
 
-    `NSBREPO2=../96b-documentation ./build-site.sh`
+    `NSBREPO2=/home/96b-documentation ./build-site.sh`
 
   * `url`: The HTTPS URL that can be used to fetch the repository if you don't have a copy of it locally. It must **not** be the SSH URL.
 
   * `dir`: Where in the combined sources directory the files from this repository should be copied.
 
 As a minimum, it is possible to work on just one of the repositories used in building a site then run the `build-site.sh` script and the build process will automatically take care of the rest, including downloading any missing repositories.
+
+When referencing a copy of a repository already on your computer (as with the `NSBREPO2` example above), the **full path** to the directory must be provided. It is not possible to use relative paths, e.g. `../96b-documentation`. This is a limitation of Docker.
 
 The built copy of the site is placed in the same directory that you are running the `build-site.sh` script from. So, for example, if you are in the 96Boards documentation directory and run the script, a directory called `staging.96boards.org` or `production.96boards.org` will be created there with the site inside it. There will also be a directory called `merged_sources` created which is where the combination of all of the repositories is placed.
 
